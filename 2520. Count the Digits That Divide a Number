@@ -1,0 +1,19 @@
+2520. Count the Digits That Divide a Number
+
+class Solution {
+    public int countDigits(int num) {
+        int count = 0;  
+        int originalNum = num; 
+        while(num != 0){
+            int first = num % 10; 
+            System.out.println("first" + first);  
+           // count = count + 1; 
+            if(originalNum % first == 0){
+                count++; 
+               
+            }
+            num = num / 10; 
+        }
+        return count; 
+    }
+}
