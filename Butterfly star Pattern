@@ -1,0 +1,41 @@
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+      int n = 5; 
+     
+      int spaces = 2 * n - 2; 
+      for(int  i = 1; i <= 2 * n -1; i++) { 
+        System.out.print("i---" + i); 
+        int stars  =i ; 
+        System.out.println("stars"  +stars);
+         if(i > n) { 
+                              System.out.println("ibefore--"  + i);
+
+           stars = 2 * n - i;  
+                   System.out.println("starsbefore"  +stars);
+
+         } 
+         for(int j = 1; j <= stars; j++){
+           System.out.print("*"); 
+         } 
+         for(int j = 1; j <= spaces; j++){
+           System.out.print(" "); 
+         }  
+          for(int j = 1; j <= stars; j++){
+           System.out.print("*"); 
+         } 
+         System.out.println(" "); 
+         if(i < n){
+           spaces -= 2; 
+           
+         }else{
+           spaces += 2; 
+         }
+         
+         
+        
+      }
+  }
+}
+
